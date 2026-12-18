@@ -1,76 +1,16 @@
-<h1 align="left">
-  <code>Hey there — I'm Ankit</code>
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="32">
-</h1>
+# Hey, I’m Ankit
 
-<code>front-end developer • sometimes backend • always learning</code>
+I’m a software engineer interested in what happens behind the UI. I build full-stack apps, work on backend reliability, and experiment with developer tools.
 
-<br/>
+## Selected work
 
-🌍 <b>Portfolio:</b> https://www.ankitmehta.tech/  
-📍 India  
+- **[Job Application Tracker](https://github.com/Mehta0007/Job-Application-Tracker)** · A full-stack Kanban app with signed-in dashboards and persistent card ordering. One of the trickier parts was keeping the client and server in sync after login and logout.
+- **[MightCode](https://github.com/Mehta0007/mightcode)** · A terminal UI prototype for a coding assistant, built with Bun, React, and OpenTUI. The interface is taking shape; model integration is not wired up in the public version.
+- **[Fizzi](https://github.com/Mehta0007/Fizzi-Soda-Project)** · An interactive frontend project built with Next.js, GSAP, and Three.js. [Live demo](https://fizzi-soda-project.vercel.app/).
+- **HookRelay** · A local webhook delivery project. The API stores the event and its delivery jobs together in PostgreSQL, and a separate worker handles delivery and retries.
 
-────────────────────────────────────────────
+## Writing
 
-## <code>→ what i'm up to</code>
+I write about things I break, fix, and learn along the way. Start with [Shallow Copy vs. Deep Copy in JavaScript](https://javascript.plainenglish.io/shallow-copy-vs-deep-copy-in-javascript-explained-like-youre-five-by-ankit-mehta-a96314303ce4).
 
-- learning <b>Next.js deeply</b>  
-- building <b>production-grade apps</b>  
-- sometimes breaking things, always fixing them 🙂  
-- chasing clean UI + smooth UX  
-
-<sub>// TODO: become senior dev before coffee gets cold</sub>
-
-────────────────────────────────────────────
-
-## <code>→ tech i use</code>
-
-### <code>core tools</code>
-<code>HTML</code> • <code>CSS</code> • <code>JavaScript</code>  
-<code>React</code> • <code>Next.js</code> • <code>Tailwind CSS</code>
-
-### <code>have built things with</code>
-<code>Node.js</code> • <code>Express</code>  
-<code>MongoDB</code> • <code>PostgreSQL</code> • <code>Supabase</code>  
-<code>Zustand</code> • <code>Context API</code>  
-<code>Redis (basic)</code>
-
-### <code>currently exploring</code>
-<code>TypeScript — baby steps</code>  
-<code>performance + accessibility</code>  
-
-<sub>/* not a bug — an undocumented feature */</sub>
-
-────────────────────────────────────────────
-
-## <code>→ projects i like ✨</code>
-
-🗒️ <b>Brogram</b> — https://brogram-workout-app.vercel.app  
-✅ <b>To-Do App</b> — https://to-do-js-alpha.vercel.app  
-🌤️ <b>Weather App</b> — https://wheather-app-wine.vercel.app  
-💱 <b>Currency Converter</b> — https://currency-converter-red-six.vercel.app  
-
-<sub>(more in progress… obviously 😄)</sub>  
-<sub>commit message: final-final-FINAL-v2</sub>
-
-────────────────────────────────────────────
-
-## <code>→ tiny facts</code>
-
-- prefers dark mode without asking  
-- tea enthusiast 🍵  
-- loves minimal design  
-- tabs > spaces… probably  
-- currently in a long-term relationship with the debugger  
-
-<sub>console.log("it works on my machine")</sub>
-
-────────────────────────────────────────────
-
-<pre>
-currently:
-becoming the developer my younger self wanted to be 🚀
-</pre>
-
-<!-- if you're reading this, you scroll too much -->
-<!-- hire me before someone else does 🙂 -->
+[Portfolio](https://www.ankitmehta.tech/) · [DEV](https://dev.to/mehta0007) · [X](https://x.com/MehtaAnkit07)
